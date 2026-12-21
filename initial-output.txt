@@ -1,0 +1,4 @@
+Self-check for TicketQueue (fictional help-desk tickets)
+PASS  a new queue is empty
+PASS  size is 1 after one add
+2 passed, 0 failed, 2 checks in total.

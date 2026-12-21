@@ -1,0 +1,10 @@
+Self-check for TicketQueue (fictional help-desk tickets)
+PASS  a new queue is empty
+PASS  size is 1 after one add
+PASS  next returns the first added ticket
+PASS  size is 2 after one next
+PASS  adding a sixth ticket to a full queue
+PASS  adding a blank ticket
+PASS  next on an empty queue
+7 passed, 0 failed, 7 checks in total.
+Exit status: 0 
